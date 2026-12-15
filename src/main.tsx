@@ -3,6 +3,9 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import App from "./App";
 import "./styles/index.css";
+import { startTimeMachineScroll } from "./timeMachineScroll";
+
+startTimeMachineScroll();
 
 // Reveal targets start hidden only when motion is allowed and JS is running.
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
